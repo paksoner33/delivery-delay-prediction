@@ -69,7 +69,7 @@ def find_best_threshold(model, X_train, y_train, cv):
 def main():
     X, y = load_data("deliveries.csv")
 
-    X_train, X_test, y_train, y_test = train_test_split(
+    X_train, _, y_train, _ = train_test_split(
         X, y,
         test_size=0.2,
         random_state=24,

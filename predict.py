@@ -8,7 +8,7 @@ features = saved["features"]
 threshold = saved["threshold"]
 
 new_delivery = pd.DataFrame(
-    [[35, 4, 17, 7.5, 3, 450, 80]],
+    [[35, 4, 17, 7.5, 450, 80]],
     columns=features
 )
 
