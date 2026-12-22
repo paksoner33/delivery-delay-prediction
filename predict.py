@@ -13,11 +13,8 @@ new_delivery = pd.DataFrame(
 )
 
 prediction = model.predict_proba(new_delivery)
-
-
-
 probability = prediction[0, 1]
-print(f"вероястность опаздания:  {probability:.2%}")
+print(f"вероятность опоздания:  {probability:.2%}")
 print(f"порог предупреждения: {threshold:.2%}")
 
 if probability >= threshold:
