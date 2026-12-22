@@ -1,0 +1,10 @@
+*.joblib
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.env
+START_HERE.md
+aaaa.py
+algo.py
